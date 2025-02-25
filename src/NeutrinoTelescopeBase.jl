@@ -1,5 +1,6 @@
 module NeutrinoTelescopeBase
 
-# Write your package code here.
+include("photon_targets.jl")
+include("detectors.jl")
 
 end
