@@ -187,7 +187,7 @@ A struct representing a spherical multi-PMT target.
 struct SphericalMultiPMTTarget{N,L,T,I} <: PixelatedTarget{Spherical{T}}
     shape::Spherical{T}
     pmt_area::Float64
-    pmt_coordinates::SMatrix{2,N,Float64,L}
+    pmt_coordinates::SMatrix{2,N,Float32,L}
     wl_acceptance::I
     module_id::UInt16
 end
